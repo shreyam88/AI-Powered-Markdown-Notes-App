@@ -1,0 +1,135 @@
+.action-buttons {
+  padding-top: 10px;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+textarea.md-input {
+  padding: 8px;
+}
+
+.outline {
+  border: 1px solid #c0c0c0;
+  border-radius: 4px;
+}
+
+.result-preview {
+  padding: 10px;
+  overflow: auto;
+}
+
+.md-editor-container {
+  height: 400px !important;
+}
+
+.variable-binding,
+.variable-textarea {
+  width: 49%;
+  height: 100%;
+}
+
+.variable-binding {
+  display: block;
+  float: right;
+}
+
+div.center {
+  transition: 0.25s;
+  position: absolute;
+  bottom: 12px;
+  width: calc(100% - 364px);
+}
+
+.center {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+//---- snackbar ---- //
+#snackbar {
+  visibility: hidden;
+  background-color: #1fd370;
+  color: #fff;
+  text-align: center;
+  border-radius: 8px;
+  padding: 12px;
+  position: fixed;
+  z-index: 2;
+  left: 12px;
+  bottom: 12px;
+  font-size: 17px;
+}
+
+#snackbar.show {
+  visibility: visible;
+  -webkit-animation:
+    fadein 0.5s,
+    fadeout 0.5s 2s;
+  animation:
+    fadein 0.5s,
+    fadeout 0.5s 2s;
+}
+
+@-webkit-keyframes fadein {
+  from {
+    bottom: 0;
+    opacity: 0;
+  }
+  to {
+    bottom: 12px;
+    opacity: 1;
+  }
+}
+
+@keyframes fadein {
+  from {
+    bottom: 0;
+    opacity: 0;
+  }
+  to {
+    bottom: 12px;
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes fadeout {
+  from {
+    bottom: 12px;
+    opacity: 1;
+  }
+  to {
+    bottom: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes fadeout {
+  from {
+    bottom: 12px;
+    opacity: 1;
+  }
+  to {
+    bottom: 0;
+    opacity: 0;
+  }
+}
+
+// LLM text completion text
+.suggestion {
+  position: absolute;
+  z-index: 1000; /* Ensure it appears above other content */
+  background-color: #00000000;
+  color: #a1a1a1;
+  padding: 5px;
+  max-width: 200px; /* Adjust as needed */
+  white-space: nowrap; /* Prevent line breaks */
+}
+
+.llm-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

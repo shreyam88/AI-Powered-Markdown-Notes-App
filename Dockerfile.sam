@@ -1,0 +1,12 @@
+FROM public.ecr.aws/sam/build-provided.al2:latest
+
+WORKDIR /var/task
+
+COPY template.yaml .
+COPY go.mod .
+COPY go.sum .
+COPY handler-crud ./handler-crud
+COPY handler-ai ./handler-ai
+COPY .aws-sam ./.aws-sam
+
+EXPOSE 3002
